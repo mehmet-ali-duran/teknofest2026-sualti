@@ -1,0 +1,117 @@
+<?xml version="1.0" ?>
+<sdf version="1.6">
+  <model name="teknik_cizim_parkur_nihai_integrated">
+    <static>true</static>
+    <pose>0 0 -9.5 0 0 0</pose>
+
+    <link name="yol_1_ust">
+      <pose>6.15 4.11 0.1 0 0 0</pose>
+      <visual name="vis_yol1">
+        <geometry><box><size>2.0 0.15 0.1</size></box></geometry>
+        <material>
+          <ambient>0.8 0.06 0.0 1.0</ambient>
+          <diffuse>0.8 0.06 0.0 1.0</diffuse>
+        </material>
+      </visual>
+      <collision name="col_yol1">
+        <geometry><box><size>2.0 0.15 0.1</size></box></geometry>
+      </collision>
+    </link>
+
+    <link name="cizgi_1">
+      <pose>6.18 4.11 0.150 0 0 0</pose>
+      <visual name="vis_cizgi1">
+        <geometry><box><size>1.94 0.03 0.002</size></box></geometry>
+        <material>
+          <ambient>0.0 0.0 0.0 1.0</ambient>
+          <diffuse>0.0 0.0 0.0 1.0</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="yol_2_ust">
+      <pose>5.225 5.185 0.1 0 0 0</pose>
+      <visual name="vis_yol2">
+        <geometry><box><size>0.15 2.3 0.1</size></box></geometry>
+        <material>
+          <ambient>0.8 0.06 0.0 1.0</ambient>
+          <diffuse>0.8 0.06 0.0 1.0</diffuse>
+        </material>
+      </visual>
+      <collision name="col_yol2">
+        <geometry><box><size>0.15 2.3 0.1</size></box></geometry>
+      </collision>
+    </link>
+
+    <link name="cizgi_2">
+      <pose>5.225 5.185 0.150 0 0 0</pose>
+      <visual name="vis_cizgi2">
+        <geometry><box><size>0.03 2.18 0.002</size></box></geometry>
+        <material>
+          <ambient>0.0 0.0 0.0 1.0</ambient>
+          <diffuse>0.0 0.0 0.0 1.0</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="yol_3_ust">
+      <pose>4.3 6.26 0.1 0 0 0</pose>
+      <visual name="vis_yol3">
+        <geometry><box><size>2.0 0.15 0.1</size></box></geometry>
+        <material>
+          <ambient>0.8 0.06 0.0 1.0</ambient>
+          <diffuse>0.8 0.06 0.0 1.0</diffuse>
+        </material>
+      </visual>
+      <collision name="col_yol3">
+        <geometry><box><size>2.0 0.15 0.1</size></box></geometry>
+      </collision>
+    </link>
+
+    <link name="cizgi_3">
+      <pose>4.27 6.26 0.150 0 0 0</pose>
+      <visual name="vis_cizgi3">
+        <geometry><box><size>1.94 0.03 0.002</size></box></geometry>
+        <material>
+          <ambient>0.0 0.0 0.0 1.0</ambient>
+          <diffuse>0.0 0.0 0.0 1.0</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="pipe_seg_0"><pose>2.1500 8.8500 0.7000 0 0.0000 0</pose><visual name="v"><geometry><box><size>0.0850 3.0000 0.0100</size></box></geometry><material><ambient>0.15 0.15 0.15 1.0</ambient><diffuse>0.15 0.15 0.15 1.0</diffuse></material></visual><collision name="c"><geometry><box><size>0.0850 3.0000 0.0100</size></box></geometry></collision></link>
+    <link name="pipe_seg_1"><pose>2.2276 8.8500 0.6898 0 0.2618 0</pose><visual name="v"><geometry><box><size>0.0850 3.0000 0.0100</size></box></geometry><material><ambient>0.15 0.15 0.15 1.0</ambient><diffuse>0.15 0.15 0.15 1.0</diffuse></material></visual><collision name="c"><geometry><box><size>0.0850 3.0000 0.0100</size></box></geometry></collision></link>
+    <link name="pipe_seg_2"><pose>2.3000 8.8500 0.6598 0 0.5236 0</pose><visual name="v"><geometry><box><size>0.0850 3.0000 0.0100</size></box></geometry><material><ambient>0.15 0.15 0.15 1.0</ambient><diffuse>0.15 0.15 0.15 1.0</diffuse></material></visual><collision name="c"><geometry><box><size>0.0850 3.0000 0.0100</size></box></geometry></collision></link>
+    <link name="pipe_seg_3"><pose>2.3621 8.8500 0.6121 0 0.7854 0</pose><visual name="v"><geometry><box><size>0.0850 3.0000 0.0100</size></box></geometry><material><ambient>0.15 0.15 0.15 1.0</ambient><diffuse>0.15 0.15 0.15 1.0</diffuse></material></visual><collision name="c"><geometry><box><size>0.0850 3.0000 0.0100</size></box></geometry></collision></link>
+    <link name="pipe_seg_4"><pose>2.4098 8.8500 0.5500 0 1.0472 0</pose><visual name="v"><geometry><box><size>0.0850 3.0000 0.0100</size></box></geometry><material><ambient>0.15 0.15 0.15 1.0</ambient><diffuse>0.15 0.15 0.15 1.0</diffuse></material></visual><collision name="c"><geometry><box><size>0.0850 3.0000 0.0100</size></box></geometry></collision></link>
+    <link name="pipe_seg_5"><pose>2.4398 8.8500 0.4776 0 1.3090 0</pose><visual name="v"><geometry><box><size>0.0850 3.0000 0.0100</size></box></geometry><material><ambient>0.15 0.15 0.15 1.0</ambient><diffuse>0.15 0.15 0.15 1.0</diffuse></material></visual><collision name="c"><geometry><box><size>0.0850 3.0000 0.0100</size></box></geometry></collision></link>
+    <link name="pipe_seg_6"><pose>2.4500 8.8500 0.4000 0 1.5708 0</pose><visual name="v"><geometry><box><size>0.0850 3.0000 0.0100</size></box></geometry><material><ambient>0.15 0.15 0.15 1.0</ambient><diffuse>0.15 0.15 0.15 1.0</diffuse></material></visual><collision name="c"><geometry><box><size>0.0850 3.0000 0.0100</size></box></geometry></collision></link>
+    <link name="pipe_seg_7"><pose>2.4398 8.8500 0.3224 0 1.8326 0</pose><visual name="v"><geometry><box><size>0.0850 3.0000 0.0100</size></box></geometry><material><ambient>0.15 0.15 0.15 1.0</ambient><diffuse>0.15 0.15 0.15 1.0</diffuse></material></visual><collision name="c"><geometry><box><size>0.0850 3.0000 0.0100</size></box></geometry></collision></link>
+    <link name="pipe_seg_8"><pose>2.4098 8.8500 0.2500 0 2.0944 0</pose><visual name="v"><geometry><box><size>0.0850 3.0000 0.0100</size></box></geometry><material><ambient>0.15 0.15 0.15 1.0</ambient><diffuse>0.15 0.15 0.15 1.0</diffuse></material></visual><collision name="c"><geometry><box><size>0.0850 3.0000 0.0100</size></box></geometry></collision></link>
+    <link name="pipe_seg_9"><pose>2.3621 8.8500 0.1879 0 2.3562 0</pose><visual name="v"><geometry><box><size>0.0850 3.0000 0.0100</size></box></geometry><material><ambient>0.15 0.15 0.15 1.0</ambient><diffuse>0.15 0.15 0.15 1.0</diffuse></material></visual><collision name="c"><geometry><box><size>0.0850 3.0000 0.0100</size></box></geometry></collision></link>
+    <link name="pipe_seg_10"><pose>2.3000 8.8500 0.1402 0 2.6180 0</pose><visual name="v"><geometry><box><size>0.0850 3.0000 0.0100</size></box></geometry><material><ambient>0.15 0.15 0.15 1.0</ambient><diffuse>0.15 0.15 0.15 1.0</diffuse></material></visual><collision name="c"><geometry><box><size>0.0850 3.0000 0.0100</size></box></geometry></collision></link>
+    <link name="pipe_seg_11"><pose>2.2276 8.8500 0.1102 0 2.8798 0</pose><visual name="v"><geometry><box><size>0.0850 3.0000 0.0100</size></box></geometry><material><ambient>0.15 0.15 0.15 1.0</ambient><diffuse>0.15 0.15 0.15 1.0</diffuse></material></visual><collision name="c"><geometry><box><size>0.0850 3.0000 0.0100</size></box></geometry></collision></link>
+    <link name="pipe_seg_12"><pose>2.1500 8.8500 0.1000 0 3.1416 0</pose><visual name="v"><geometry><box><size>0.0850 3.0000 0.0100</size></box></geometry><material><ambient>0.15 0.15 0.15 1.0</ambient><diffuse>0.15 0.15 0.15 1.0</diffuse></material></visual><collision name="c"><geometry><box><size>0.0850 3.0000 0.0100</size></box></geometry></collision></link>
+    <link name="pipe_seg_13"><pose>2.0724 8.8500 0.1102 0 -2.8798 0</pose><visual name="v"><geometry><box><size>0.0850 3.0000 0.0100</size></box></geometry><material><ambient>0.15 0.15 0.15 1.0</ambient><diffuse>0.15 0.15 0.15 1.0</diffuse></material></visual><collision name="c"><geometry><box><size>0.0850 3.0000 0.0100</size></box></geometry></collision></link>
+    <link name="pipe_seg_14"><pose>2.0000 8.8500 0.1402 0 -2.6180 0</pose><visual name="v"><geometry><box><size>0.0850 3.0000 0.0100</size></box></geometry><material><ambient>0.15 0.15 0.15 1.0</ambient><diffuse>0.15 0.15 0.15 1.0</diffuse></material></visual><collision name="c"><geometry><box><size>0.0850 3.0000 0.0100</size></box></geometry></collision></link>
+    <link name="pipe_seg_15"><pose>1.9379 8.8500 0.1879 0 -2.3562 0</pose><visual name="v"><geometry><box><size>0.0850 3.0000 0.0100</size></box></geometry><material><ambient>0.15 0.15 0.15 1.0</ambient><diffuse>0.15 0.15 0.15 1.0</diffuse></material></visual><collision name="c"><geometry><box><size>0.0850 3.0000 0.0100</size></box></geometry></collision></link>
+    <link name="pipe_seg_16"><pose>1.8902 8.8500 0.2500 0 -2.0944 0</pose><visual name="v"><geometry><box><size>0.0850 3.0000 0.0100</size></box></geometry><material><ambient>0.15 0.15 0.15 1.0</ambient><diffuse>0.15 0.15 0.15 1.0</diffuse></material></visual><collision name="c"><geometry><box><size>0.0850 3.0000 0.0100</size></box></geometry></collision></link>
+    <link name="pipe_seg_17"><pose>1.8602 8.8500 0.3224 0 -1.8326 0</pose><visual name="v"><geometry><box><size>0.0850 3.0000 0.0100</size></box></geometry><material><ambient>0.15 0.15 0.15 1.0</ambient><diffuse>0.15 0.15 0.15 1.0</diffuse></material></visual><collision name="c"><geometry><box><size>0.0850 3.0000 0.0100</size></box></geometry></collision></link>
+    <link name="pipe_seg_18"><pose>1.8500 8.8500 0.4000 0 -1.5708 0</pose><visual name="v"><geometry><box><size>0.0850 3.0000 0.0100</size></box></geometry><material><ambient>0.15 0.15 0.15 1.0</ambient><diffuse>0.15 0.15 0.15 1.0</diffuse></material></visual><collision name="c"><geometry><box><size>0.0850 3.0000 0.0100</size></box></geometry></collision></link>
+    <link name="pipe_seg_19"><pose>1.8602 8.8500 0.4776 0 -1.3090 0</pose><visual name="v"><geometry><box><size>0.0850 3.0000 0.0100</size></box></geometry><material><ambient>0.15 0.15 0.15 1.0</ambient><diffuse>0.15 0.15 0.15 1.0</diffuse></material></visual><collision name="c"><geometry><box><size>0.0850 3.0000 0.0100</size></box></geometry></collision></link>
+    <link name="pipe_seg_20"><pose>1.8902 8.8500 0.5500 0 -1.0472 0</pose><visual name="v"><geometry><box><size>0.0850 3.0000 0.0100</size></box></geometry><material><ambient>0.15 0.15 0.15 1.0</ambient><diffuse>0.15 0.15 0.15 1.0</diffuse></material></visual><collision name="c"><geometry><box><size>0.0850 3.0000 0.0100</size></box></geometry></collision></link>
+    <link name="pipe_seg_21"><pose>1.9379 8.8500 0.6121 0 -0.7854 0</pose><visual name="v"><geometry><box><size>0.0850 3.0000 0.0100</size></box></geometry><material><ambient>0.15 0.15 0.15 1.0</ambient><diffuse>0.15 0.15 0.15 1.0</diffuse></material></visual><collision name="c"><geometry><box><size>0.0850 3.0000 0.0100</size></box></geometry></collision></link>
+    <link name="pipe_seg_22"><pose>2.0000 8.8500 0.6598 0 -0.5236 0</pose><visual name="v"><geometry><box><size>0.0850 3.0000 0.0100</size></box></geometry><material><ambient>0.15 0.15 0.15 1.0</ambient><diffuse>0.15 0.15 0.15 1.0</diffuse></material></visual><collision name="c"><geometry><box><size>0.0850 3.0000 0.0100</size></box></geometry></collision></link>
+    <link name="pipe_seg_23"><pose>2.0724 8.8500 0.6898 0 -0.2618 0</pose><visual name="v"><geometry><box><size>0.0850 3.0000 0.0100</size></box></geometry><material><ambient>0.15 0.15 0.15 1.0</ambient><diffuse>0.15 0.15 0.15 1.0</diffuse></material></visual><collision name="c"><geometry><box><size>0.0850 3.0000 0.0100</size></box></geometry></collision></link>
+
+    <link name="gorev_hedefi">
+      <pose>2.15 8.85 0.30 0 0 0</pose> 
+      <visual name="vis_hedef">
+        <geometry><box><size>0.08 0.02 0.12</size></box></geometry>
+        <material><ambient>0.0 0.8 0.8 1.0</ambient><diffuse>0.0 0.8 0.8 1.0</diffuse></material>
+      </visual>
+      <collision name="col_hedef"><geometry><box><size>0.08 0.02 0.12</size></box></geometry></collision>
+    </link>
+
+  </model>
+</sdf>
