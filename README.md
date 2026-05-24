@@ -116,10 +116,10 @@ sudo /opt/ros/jazzy/lib/mavros/install_geographiclib_datasets.sh
 
 ```bash
 cd ~/dave_ws/src
-git clone https://github.com/DerinMaviRobotik/teknofest2026-sualti.git
+git clone https://github.com/mehmet-ali-duran/teknofest2026-sualti.git
 
 # Klasör adı kontrol: sualti_bringup ve sualti_gui src/ altında görünmeli
-ls ~/dave_ws/src/
+ls ~/dave_ws/src/teknofest2026-sualti/
 ```
 
 > **Not:** Repoyu doğrudan `dave_ws/src/` içine clone'layın. Alt klasör oluşturmayın.
@@ -129,7 +129,7 @@ ls ~/dave_ws/src/
 Bu script DAVE kaynak dosyalarını (bluerov2 model + world) değiştirir ve yedek alır:
 
 ```bash
-cd ~/dave_ws/src/sualti_bringup
+cd ~/dave_ws/src/teknofest2026-sualti/sualti_bringup
 bash scripts/apply_overlays.sh
 ```
 
